@@ -67,6 +67,7 @@ function App() {
 
   return (
     <div className="container text-center">
+      <h1 className= "mb-3">Dashboard</h1>
       <div className="table-responsive">
         <table className="table table-bordered">
           <tbody>
