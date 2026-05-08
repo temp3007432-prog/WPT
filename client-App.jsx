@@ -14,9 +14,9 @@ function App() {
     });
   };
 
-  useEffect(() => {
-    getData();
-  }, []);
+  // useEffect(() => {
+  //   getData();
+  // }, []);
 
   const edit = (empToBeEdited) => {
     setEmp(empToBeEdited);
@@ -108,17 +108,23 @@ function App() {
               </td>
             </tr>
             <tr>
+              <td>
+                Course
+              </td>
+              <td>
               <select value={emp.course} onChange={onTextChange} name="course" className="form-control">
                 <option value="MCA">MCA</option>
                 <option value="BCA">BCA</option>
                 <option value="BSC">BSC</option>
               </select>
+              </td>
             </tr>
             <tr>
               <td></td>
               <td>
                 <button className="btn btn-primary" onClick={addRecord}>Add Record</button>{" "}
-                <button className="btn btn-success" onClick={updateRecord}>Update Record</button>
+                <button className="btn btn-success" onClick={updateRecord}>Update Record</button>{" "}
+                <button className="btn btn-success" onClick={getData}>Show Record</button>
               </td>
             </tr>
           </tbody>
