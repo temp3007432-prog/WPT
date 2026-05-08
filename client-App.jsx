@@ -3,7 +3,7 @@ import axios from "axios";
 import { useState, useEffect } from "react";
 
 function App() {
-  const [emp, setEmp] = useState({ no: 0, name: "", address: "" });
+  const [emp, setEmp] = useState({ no: 0, name: "", address: "", date:"", course:""});
   const [emps, setEmps] = useState([]);
 
   const url = "http://localhost:4141/employee";
@@ -103,6 +103,18 @@ function App() {
                   value={emp.address}
                   onChange={onTextChange}
                   name="address"
+                  className="form-control"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td>Date</td>
+              <td>
+                <input
+                  type="date"
+                  value={emp.date}
+                  onChange={onTextChange}
+                  name="date"
                   className="form-control"
                 />
               </td>
