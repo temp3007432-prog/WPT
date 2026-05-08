@@ -31,7 +31,7 @@ function App() {
   const addRecord = ()=>{
     axios.post(url, emp).then((result)=>{
       if(result.data.affectedRows > 0){
-        setEmp({no:0, name:"", address:""})
+        setEmp({no:0, name:"", address:"", course:""})
         getData();
       }
       else
@@ -106,6 +106,13 @@ function App() {
                   className="form-control"
                 />
               </td>
+            </tr>
+            <tr>
+              <select value={emp.course} onChange={onTextChange} name="course" className="form-control">
+                <option value="MCA">MCA</option>
+                <option value="BCA">BCA</option>
+                <option value="BSC">BSC</option>
+              </select>
             </tr>
             <tr>
               <td></td>
